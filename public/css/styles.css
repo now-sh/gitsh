@@ -57,7 +57,7 @@ header {
   background: none;
   border: none;
   color: #ffffff;
-  border-bottom: 2px solid #ffffff;
+  border-bottom: 0.125rem solid #ffffff;
   text-align: center;
   font-size: 1.25rem;
   transition: border-bottom-color 0.3s ease-in-out;
@@ -82,7 +82,7 @@ header {
   border: none;
   background-color: #56bc58;
   padding: 0.75em 1.25rem;
-  box-shadow: 3px 3px 0 0 #ffffff;
+  box-shadow: 0.1875rem 0.1875rem 0 0 #ffffff;
   transition: box-shadow 0.2s ease-in-out;
 }
 
@@ -111,8 +111,8 @@ header {
 }
 /* navBar */
 navBarMenu {
-  height: 48px;
-  border-radius: 1px;
+  height: 3rem;
+  border-radius: 0.0625rem;
   margin-top: 1rem;
   margin-bottom: 3rem;
   background-color: #262626;
@@ -143,9 +143,9 @@ navBarMenu {
 .topnav a {
   float: left;
   color: white;
-  padding: 14px 16px;
+  padding: 0.875rem 1rem;
   text-decoration: none;
-  font-size: 17px;
+  font-size: 1.0625rem;
 }
 
 .topnav a.icon {
