@@ -46,6 +46,17 @@
           flex: 0 0 auto;
         }
       }
+      /* Keep cookie banner button labels on one line. */
+      .cc-window .cc-compliance {
+        gap: 0.5rem;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .cc-window .cc-compliance .cc-btn {
+        flex: 0 0 auto;
+        white-space: nowrap;
+        min-width: 6rem;
+      }
     </style>
 
     <script
@@ -59,6 +70,23 @@
     <script src="https://unpkg.com/vue@2.6.11/dist/vue.js" defer></script>
     <script src="/js/app.js" defer></script>
     <title>URL Shortner</title>
+    <style>
+      /* Accent colors readable on the dark background. */
+      :root {
+        --accent: #8ab4f8;
+        --accent-warm: #ffd166;
+        --accent-alt: #ff9ad5;
+      }
+      .text-accent {
+        color: var(--accent);
+      }
+      .text-accent-warm {
+        color: var(--accent-warm);
+      }
+      .text-accent-alt {
+        color: var(--accent-alt);
+      }
+    </style>
   </head>
 
   <body>
@@ -244,7 +272,7 @@
             <!-- End Casjays Developments Footer -->
 
             <!-- Theme powered -->
-            <div class="text-center" style="color: royalblue">
+            <div class="text-center text-accent">
               <br />
               Made with 💜💜💜💜💜💜 by
               <br />
